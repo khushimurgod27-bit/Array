@@ -1,0 +1,8 @@
+scores=list(map(int,input("Enter the scores separated by space: ").split()))
+total=sum(scores)
+average=total/len(scores)
+print("scores:", scores)
+print("sum:", total)
+print("average:", average)
+print("Maximum score:", max(scores))
+print("Minimum score:", min(scores))
